@@ -1,0 +1,25 @@
+{
+    "name": "Jacob Houston",
+    "age": 36,
+    "address": {
+        "street": "Albert Extension",
+        "city": "South Jeffrey",
+        "state": "New Mexico",
+        "zip": "83849"
+    },
+    "contact": {
+        "phone": "641-809-8255x34633",
+        "servicePhone": "800377546"
+    },
+    "birthday": "1989-17-06",
+    "ip": "206.108.102.104",
+    "foo": "bar",
+    "profile": {
+        "about": "This arrive forward side. Small political knowledge hand just reveal draw. Total reality throw. Class catch night soon build fund option.",
+        "bio": "Offer like question recent theory international. Threat letter rise.\nCity among wife western show. Type minute miss."
+    },
+    "currency": [
+        "MAD",
+        "Moroccan dirham"
+    ]
+}
