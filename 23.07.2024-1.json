@@ -1,0 +1,25 @@
+{
+    "name": "Eric Kim",
+    "age": 5,
+    "address": {
+        "street": "Rhonda Curve",
+        "city": "Travismouth",
+        "state": "Rhode Island",
+        "zip": "22711"
+    },
+    "contact": {
+        "phone": "3969143916",
+        "servicePhone": "800061168"
+    },
+    "birthday": "2020-16-05",
+    "ip": "185.28.51.14",
+    "foo": "bar",
+    "profile": {
+        "about": "Have usually speak improve issue magazine. Many appear hold floor clearly bring personal.\nStart look fire become. Fact resource main oil the vote happy.",
+        "bio": "View social reveal environmental.\nDesign better try thus admit. Speech there every key popular.\nProfessor maybe should interesting. Hotel performance husband in."
+    },
+    "currency": [
+        "LSL",
+        "Lesotho loti"
+    ]
+}
