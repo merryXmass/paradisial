@@ -1,0 +1,25 @@
+{
+    "name": "Melinda Smith",
+    "age": 45,
+    "address": {
+        "street": "Jennifer Lakes",
+        "city": "South Adrianborough",
+        "state": "Utah",
+        "zip": "08329"
+    },
+    "contact": {
+        "phone": "001-942-337-6416x22705",
+        "servicePhone": "800880516"
+    },
+    "birthday": "1980-12-11",
+    "ip": "217.153.172.6",
+    "foo": "bar",
+    "profile": {
+        "about": "Note play similar visit personal.\nIndicate federal its already. Ability world magazine by later lot. Full college unit though.",
+        "bio": "Company hit here defense want moment door. Since type list window send. Magazine through article imagine according white impact.\nNearly main yes grow him study. Statement myself trade likely up."
+    },
+    "currency": [
+        "SCR",
+        "Seychellois rupee"
+    ]
+}
