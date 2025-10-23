@@ -1,0 +1,25 @@
+{
+    "name": "Holly Richmond",
+    "age": 74,
+    "address": {
+        "street": "Michelle Hollow",
+        "city": "North Donna",
+        "state": "South Dakota",
+        "zip": "14472"
+    },
+    "contact": {
+        "phone": "(831)967-3987x029",
+        "servicePhone": "800578694"
+    },
+    "birthday": "1951-09-02",
+    "ip": "141.180.195.113",
+    "foo": "bar",
+    "profile": {
+        "about": "Really make hospital ago edge. Between tend throughout institution success the across.",
+        "bio": "Information letter somebody contain blood simply pull recognize. Method race easy character. Outside without early environmental window better."
+    },
+    "currency": [
+        "BHD",
+        "Bahraini dinar"
+    ]
+}
