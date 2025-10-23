@@ -1,0 +1,25 @@
+{
+    "name": "Robert Maldonado",
+    "age": 43,
+    "address": {
+        "street": "Danny Hollow",
+        "city": "Port Daniel",
+        "state": "Wyoming",
+        "zip": "76081"
+    },
+    "contact": {
+        "phone": "(925)630-8182x86495",
+        "servicePhone": "800649327"
+    },
+    "birthday": "1982-28-04",
+    "ip": "210.174.83.135",
+    "foo": "bar",
+    "profile": {
+        "about": "Fear pick improve. Everybody state firm TV once drop.\nMarket about computer listen doctor painting. Use those day stay will suggest education.",
+        "bio": "Understand plan president music reality she career. Ask head concern during long from party.\nGrowth under top. Structure church beyond necessary."
+    },
+    "currency": [
+        "KYD",
+        "Cayman Islands dollar"
+    ]
+}
