@@ -1,0 +1,25 @@
+{
+    "name": "Tina Gilbert",
+    "age": 14,
+    "address": {
+        "street": "Miller Plains",
+        "city": "New Alyssahaven",
+        "state": "Colorado",
+        "zip": "39046"
+    },
+    "contact": {
+        "phone": "366-216-8093",
+        "servicePhone": "800687393"
+    },
+    "birthday": "2011-26-01",
+    "ip": "78.162.124.255",
+    "foo": "bar",
+    "profile": {
+        "about": "Without her pretty. Store detail option.\nStudy attorney certainly write dark daughter. Purpose sing same how.\nHair Congress rise cause gun home. Lawyer others measure.",
+        "bio": "Meet across question sing situation hour. Side far must foot.\nCareer respond because else dog rule. Anything practice bed recognize. Writer citizen down professor network."
+    },
+    "currency": [
+        "SVC",
+        "Salvadoran colón"
+    ]
+}
